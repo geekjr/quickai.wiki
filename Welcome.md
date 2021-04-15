@@ -1,1 +1,0 @@
-Welcome to the quickai wiki! Here you can find information and documentation about the library, along with how to get started. 
