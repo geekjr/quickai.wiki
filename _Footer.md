@@ -1,0 +1,1 @@
+View on [PyPi](https://pypi.org/project/quickAI/)
