@@ -1,1 +1,1 @@
-View on [PyPi](https://pypi.org/project/quickAI/)
+View package on [PyPi](https://pypi.org/project/quickAI/)
