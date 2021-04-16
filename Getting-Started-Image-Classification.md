@@ -15,3 +15,4 @@ In the above line of code we call the `ImageClassification` with `vgg16` as the 
 
 Now, go ahead and run `image_classification_cars.py`. After a few seconds, the model training process will start, and once that is done, you will see a new file in your directory called `cars.h5`. That file contains your model. Congrats, you have just trained your first model using quickai!
 
+Check out the [next](https://github.com/geekjr/quickai/wiki/Loading-image-classification-model-for-inference) tutorial to see how to use this model for inference. 
