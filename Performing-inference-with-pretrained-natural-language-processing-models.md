@@ -38,3 +38,5 @@ print(answer)
 ```
 
 Once you run the file, you will see the answer to the question in the console. 
+
+quickai can also perform summarization and NER. All of the tasks have the same basic structure, and mostly common parameters. 
