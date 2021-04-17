@@ -31,4 +31,10 @@ Lets try question and answering now. Create a new Python file, `q_a.py`, and add
 from quickai import q_and_a
 ```
 
-The `q_and_a` has 2 required paraters: context, which is the text to get answers from, and question, which is the question to ask. 
+The `q_and_a` has 2 required paraters: context, which is the text to get answers from, and question, which is the question to ask:
+```python
+answer = q_and_a("The bridge was blue. ", "What color was the bridge?")
+print(answer)
+```
+
+Once you run the file, you will see the answer to the question in the console. 
