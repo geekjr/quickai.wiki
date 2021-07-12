@@ -1,4 +1,6 @@
-Here, you will see how to get started with quickai for YOLOV4 inferance. We will be using pre-trained weights to perform inference! Start by cloning the repo. Once you have done that, download the `checkpoints/` folder from the link on the README and copy it to the `examples/` folder in the repo. In the examples folder, go ahead and run `yolov4_image.py`. After some time depending on your system configuration, you will see a window pop up with an image that has boxes on it. These boxes are the detections. Now, lets look at the code for `yolov4_image.py`. 
+Here, you will see how to get started with quickai for YOLOV4 inferance. We will be using pre-trained weights to perform inference! 
+
+Start by cloning the repo. Once you have done that, download the `checkpoints/` folder from the link on the README and copy it to the `examples/` folder in the repo. In the examples folder, go ahead and run `yolov4_image.py`. After some time depending on your system configuration, you will see a window pop up with an image that has boxes on it. These boxes are the detections. Now, lets look at the code for `yolov4_image.py`. 
 ```python
 from quickai import YOLOV4
 
