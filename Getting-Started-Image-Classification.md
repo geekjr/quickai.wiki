@@ -11,7 +11,7 @@ Once you have imported that class, lets call it to train our model:
 ImageClassification("vgg16", "./train", "cars", save_ios=True)
 ```
 
-In the above line of code we call the `ImageClassification` with `vgg16` as the `model_type`, `./train` as `path`, and `cars` as `save`. `model_type` is the parameter that specifies what model architecture to use in our model, `path` is the path that contains our training data, and `save` is the name of the `.h5` file to save the model to. The `save_ios` parameter is a boolean for if an iOS version(.mlmodel) of the model should be saved. 
+In the above line of code we call the `ImageClassification` with `vgg16` as the `model_type`, `./train` as `path`, and `cars` as `save`. `model_type` is the parameter that specifies what model architecture to use in our model, `path` is the path that contains our training data, and `save` is the name of the `.h5` file to save the model to. The `save_ios` parameter is a boolean for if an Apple version(.mlmodel) of the model should be saved. 
 
 Now, go ahead and run `image_classification_cars.py`. After a few seconds, the model training process will start, and once that is done, you will see a new file in your directory called `cars.h5`. That file contains your model. Congrats, you have just trained your first model using quickai!
 
